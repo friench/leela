@@ -1,0 +1,4 @@
+__pycache__/
+*.skill
+leela-session-*.md
+*.rolls.json
